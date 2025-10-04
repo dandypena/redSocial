@@ -1,0 +1,121 @@
+/* global.css
+   Estilos globales ligeros para la app basada en W3.CSS.
+   Guarda como src/styles/global.css  */
+
+@import url('https://fonts.googleapis.com/css?family=Open+Sans:300,400,600,700&display=swap');
+
+/* Base */
+html, body, h1, h2, h3, h4, h5, h6 {
+  font-family: 'Open Sans', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: #f4f7fb; /* fondo suave */
+  color: #2d2d2d;
+  margin: 0;
+  padding: 0;
+}
+
+/* Contenedor principal */
+.w3-container.w3-content {
+  padding-bottom: 48px;
+}
+
+/* Tarjetas: suavizar sombras y bordes */
+.w3-card {
+  box-shadow: 0 6px 18px rgba(33,33,33,0.08);
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Avatares consistente */
+.w3-circle {
+  object-fit: cover;
+}
+
+/* Formulario de publicación / textarea */
+.post-textarea,
+textarea.post-textarea,
+.w3-card .w3-border.w3-padding,
+.contenteditable-status {
+  min-height: 88px;
+  padding: 10px;
+  border-radius: 8px;
+  resize: vertical;
+  outline: none;
+  font-size: 14px;
+  line-height: 1.45;
+}
+
+/* Si usas <p contentEditable>, darle estilo amigable */
+[contenteditable="true"] {
+  min-height: 48px;
+  padding: 8px 10px;
+  border-radius: 6px;
+}
+
+/* Botones: micro-animación y bordes suaves */
+.w3-button {
+  transition: transform .08s ease, box-shadow .08s ease, opacity .08s ease;
+  border-radius: 8px;
+  font-weight: 600;
+}
+.w3-button:active { transform: translateY(1px); }
+
+/* Acciones del post (Like / Comment) */
+.post-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* Badge pequeño */
+.w3-badge {
+  font-weight: 600;
+}
+
+/* Imágenes en posts: responsivas */
+.w3-container img,
+.w3-row-padding img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 8px;
+}
+
+/* Tarjeta de solicitud de amistad */
+.friend-card {
+  padding: 12px;
+  text-align: center;
+}
+.friend-card img {
+  width: 70%;
+  max-width: 120px;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+/* Separación entre tarjetas del right sidebar */
+.w3-col.m2 > .w3-card,
+.w3-col.m2 > .w3-card + .w3-card {
+  margin-bottom: 14px;
+}
+
+/* Footer pequeño */
+footer.w3-container {
+  border-top: 1px solid rgba(0,0,0,0.04);
+}
+
+/* Pequeñas utilidades */
+.center { text-align: center; }
+.like-count { font-weight: 700; margin-left: 6px; }
+
+/* Responsive: columnas apilan en pantallas pequeñas */
+@media (max-width: 600px) {
+  .w3-col.m3, .w3-col.m7, .w3-col.m2 { width: 100% !important; margin-bottom: 16px; }
+  .w3-top .w3-bar .w3-hide-small { display: none !important; }
+  .w3-container.w3-content { padding-left: 12px; padding-right: 12px; }
+}
